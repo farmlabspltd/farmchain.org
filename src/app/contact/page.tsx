@@ -1,12 +1,9 @@
-import PageHero from "@/components/shared/PageHero";
-
 export default function ContactPage() {
   return (
-    <>
-      <PageHero
-        title="Contact"
-        subtitle="Get in touch with the Farm Chain team"
-      />
-    </>
+    <main className="container py-5">
+      <h1>Contact</h1>
+
+      <p>Contact the Farm Chain team.</p>
+    </main>
   );
 }

@@ -1,17 +1,7 @@
 "use client";
 
 import Link from "next/link";
-
-const menu = [
-  { name: "Home", href: "/" },
-  { name: "About", href: "/about" },
-  { name: "Ecosystem", href: "/ecosystem" },
-  { name: "Developers", href: "/developers" },
-  { name: "Validators", href: "/validators" },
-  { name: "Docs", href: "/docs" },
-  { name: "Blog", href: "/blog" },
-  { name: "Contact", href: "/contact" },
-];
+import menu from "@/data/navigation";
 
 export default function Navigation() {
   return (

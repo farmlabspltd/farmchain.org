@@ -1,17 +1,19 @@
-export interface NavItem {
-  title: string;
-  href: string;
+import type { Route } from "next";
+
+export interface NavigationItem {
+  name: string;
+  href: Route;
 }
 
-const navigation: NavItem[] = [
-  { title: "Home", href: "/" },
-  { title: "About", href: "/about" },
-  { title: "Ecosystem", href: "/ecosystem" },
-  { title: "Developers", href: "/developers" },
-  { title: "Validators", href: "/validators" },
-  { title: "Docs", href: "/docs" },
-  { title: "Blog", href: "/blog" },
-  { title: "Contact", href: "/contact" },
+const menu: NavigationItem[] = [
+  { name: "Home", href: "/" },
+  { name: "About", href: "/about" },
+  { name: "Ecosystem", href: "/ecosystem" },
+  { name: "Developers", href: "/developers" },
+  { name: "Validators", href: "/validators" },
+  { name: "Docs", href: "/docs" },
+  { name: "Blog", href: "/blog" },
+  { name: "Contact", href: "/contact" },
 ];
 
-export default navigation;
+export default menu;

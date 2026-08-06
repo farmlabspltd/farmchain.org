@@ -1,12 +1,12 @@
-import PageHero from "@/components/shared/PageHero";
-
 export default function BlogPage() {
   return (
-    <>
-      <PageHero
-        title="Blog"
-        subtitle="Latest Farm Chain News"
-      />
-    </>
+    <main className="container py-5">
+      <h1>Farm Chain News</h1>
+
+      <p>
+        Latest ecosystem updates, validator announcements,
+        roadmap progress, and developer news.
+      </p>
+    </main>
   );
 }
