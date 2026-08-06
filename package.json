@@ -9,6 +9,7 @@
   },
   "dependencies": {
     "bootstrap": "^5.3.8",
+    "framer-motion": "^13.0.0",
     "gsap": "^3.13.0",
     "jarallax": "^2.2.1",
     "marquee3000": "^1.1.1",

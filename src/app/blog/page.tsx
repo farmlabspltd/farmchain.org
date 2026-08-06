@@ -1,0 +1,12 @@
+import PageHero from "@/components/shared/PageHero";
+
+export default function BlogPage() {
+  return (
+    <>
+      <PageHero
+        title="Blog"
+        subtitle="Latest Farm Chain News"
+      />
+    </>
+  );
+}

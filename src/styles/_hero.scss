@@ -1,0 +1,27 @@
+@use "./variables" as *;
+
+.fc-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 140px 0 100px;
+  min-height: 100vh;
+}
+
+.fc-hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at top right, rgba(22,163,74,.18), transparent 35%),
+    radial-gradient(circle at bottom left, rgba(251,191,36,.12), transparent 30%);
+  pointer-events: none;
+}
+
+.fc-badge {
+  display: inline-block;
+  padding: .5rem 1rem;
+  border-radius: 999px;
+  background: rgba(22,163,74,.12);
+  border: 1px solid rgba(22,163,74,.4);
+  color: #16A34A;
+  margin-bottom: 1rem;
+}

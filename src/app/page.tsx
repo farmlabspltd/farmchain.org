@@ -1,7 +1,15 @@
-import HomePreview from "@/components/homes/home";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
+import Home from "@/components/home";
 
-export default function index() {
+export default function Page() {
   return (
-    <HomePreview />
-  )
+    <>
+      <Header />
+
+      <Home />
+
+      <Footer />
+    </>
+  );
 }

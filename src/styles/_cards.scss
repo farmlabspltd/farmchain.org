@@ -1,0 +1,18 @@
+@use "./mixins" as *;
+@use "./variables" as *;
+
+.fc-card {
+
+    @include glass;
+
+    padding: 30px;
+
+    transition: $transition;
+
+}
+
+.fc-card:hover {
+
+    transform: translateY(-8px);
+
+}

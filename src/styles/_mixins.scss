@@ -1,0 +1,15 @@
+@use "./variables" as *;
+
+@mixin glass {
+
+    background: $glass;
+
+    border: 1px solid $border;
+
+    backdrop-filter: blur(20px);
+
+    border-radius: $radius;
+
+    box-shadow: $shadow;
+
+}

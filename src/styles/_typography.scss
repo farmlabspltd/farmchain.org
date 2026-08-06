@@ -1,0 +1,29 @@
+@use "./variables" as *;
+
+body{
+
+    background:$background;
+
+    color:$text;
+
+    font-family:Inter,sans-serif;
+
+}
+
+h1,h2,h3,h4,h5,h6{
+
+    font-family:"Space Grotesk",sans-serif;
+
+    font-weight:700;
+
+    color:white;
+
+}
+
+p{
+
+    color:$text-muted;
+
+    line-height:1.8;
+
+}
