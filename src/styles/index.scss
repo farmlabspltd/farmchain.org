@@ -2,7 +2,46 @@
 @import "../../public/assets/css/flaticon.css";
 @import "../../public/assets/css/tabler-icons.min.css";
 @import "../../public/assets/scss/styles.scss"; 
-@import "./v2-navigation";
-@import "./v2-hero";
-@import "./v2-network";
-@import "./v2-ecosystem";
+@import "./navigation";
+@import "./hero";
+@import "./network";
+@import "./ecosystem";
+@import "./developers";
+@import "./footer";
+
+/* =========================================
+   FARM CHAIN - GLOBAL TYPOGRAPHY
+   ========================================= */
+
+.fc-page {
+  color: #ffffff;
+}
+
+.fc-page h1,
+.fc-page h2,
+.fc-page h3,
+.fc-page h4,
+.fc-page h5,
+.fc-page h6 {
+  color: #ffffff;
+}
+
+/* Hero heading gradient */
+.fc-page .fc-hero h1 span {
+  background: linear-gradient(
+    100deg,
+    #ffffff 10%,
+    #76df91 90%
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Section heading accent */
+.fc-page .fc-ecosystem-heading h2 span,
+.fc-page .fc-developers-heading h2 span {
+  color: #1FB956;
+  -webkit-text-fill-color: #1FB956;
+}

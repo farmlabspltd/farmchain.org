@@ -1,6 +1,6 @@
 import type { Route } from "next";
 
-export interface V2NavItem {
+export interface NavItem {
   label: string;
   href?: Route;
   children?: {
@@ -10,7 +10,7 @@ export interface V2NavItem {
   }[];
 }
 
-const navigation: V2NavItem[] = [
+const navigation: NavItem[] = [
   {
     label: "Network",
     children: [

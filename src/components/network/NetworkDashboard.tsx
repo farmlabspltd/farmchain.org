@@ -18,7 +18,7 @@ interface NetworkData {
   blockTime: string;
 }
 
-export default function V2NetworkDashboard() {
+export default function NetworkDashboard() {
   const [data, setData] =
     useState<NetworkData | null>(null);
 
@@ -71,16 +71,16 @@ export default function V2NetworkDashboard() {
   }, []);
 
   return (
-    <section className="fc-v2-network-dashboard">
+    <section className="fc-network-dashboard">
 
       <div className="container">
 
         {/* Header */}
 
-        <div className="fc-v2-network-dashboard-header">
+        <div className="fc-network-dashboard-header">
 
           <div>
-            <span className="fc-v2-section-eyebrow">
+            <span className="fc-section-eyebrow">
               NETWORK
             </span>
 
@@ -97,8 +97,8 @@ export default function V2NetworkDashboard() {
           <div
             className={
               data && !error
-                ? "fc-v2-network-status online"
-                : "fc-v2-network-status"
+                ? "fc-network-status online"
+                : "fc-network-status"
             }
           >
             <span />
@@ -114,7 +114,7 @@ export default function V2NetworkDashboard() {
 
         {/* Stats */}
 
-        <div className="fc-v2-network-grid">
+        <div className="fc-network-grid">
 
           <NetworkCard
             label="Block Height"
@@ -198,7 +198,7 @@ function NetworkCard({
   value: string;
 }) {
   return (
-    <div className="fc-v2-network-card-item">
+    <div className="fc-network-card-item">
 
       <span>{label}</span>
 

@@ -1,4 +1,4 @@
-const RPC_URL = process.env.NEXT_PUBLIC_FARMCHAIN_RPC_URL;
+const RPC_URL = process.env.FARMCHAIN_RPC_URL;
 
 export interface FarmChainBlock {
   number: string;
@@ -22,7 +22,7 @@ async function rpcCall<T>(
 ): Promise<T> {
   if (!RPC_URL) {
     throw new Error(
-      "NEXT_PUBLIC_FARMCHAIN_RPC_URL is not configured"
+      "FARMCHAIN_RPC_URL is not configured"
     );
   }
 

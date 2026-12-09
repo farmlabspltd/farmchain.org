@@ -1,15 +1,19 @@
-import Header from "@/components/layout/Header";
-import Footer from "@/components/layout/Footer";
-import Home from "@/components/home";
+import Header from "@/components/navigation/Header";
+import Hero from "@/components/hero/Hero";
+import NetworkDashboard from "@/components/network/NetworkDashboard";
+import Ecosystem from "@/components/ecosystem/Ecosystem";
+import DeveloperHub from "@/components/developers/DeveloperHub";
+import Footer from "@/components/footer/Footer";
 
 export default function Page() {
   return (
-    <>
+    <main className="fc-page">
       <Header />
-
-      <Home />
-
+      <Hero />
+      <NetworkDashboard />
+      <Ecosystem />
+      <DeveloperHub />
       <Footer />
-    </>
+    </main>
   );
 }

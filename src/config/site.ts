@@ -22,7 +22,7 @@ const siteConfig = {
 
   blockTime: "10 sec",
 
-  consensus: "PolyBFT",
+  consensus: "IBFT",
 };
 
 export default siteConfig;

@@ -1,18 +1,18 @@
 import Link from "next/link";
 
-export default function V2Hero() {
+export default function Hero() {
   return (
-    <section className="fc-v2-hero">
-      <div className="fc-v2-hero-grid" />
+    <section className="fc-hero">
+      <div className="fc-hero-grid" />
 
       <div className="container">
-        <div className="fc-v2-hero-content">
+        <div className="fc-hero-content">
 
           {/* Eyebrow */}
-          <div className="fc-v2-eyebrow">
-            <span className="fc-v2-status-dot" />
+          <div className="fc-eyebrow">
+            <span className="fc-status-dot" />
             FARM CHAIN MAINNET
-            <span className="fc-v2-live">ONLINE</span>
+            <span className="fc-live">ONLINE</span>
           </div>
 
           {/* Heading */}
@@ -22,18 +22,18 @@ export default function V2Hero() {
           </h1>
 
           {/* Description */}
-          <p className="fc-v2-hero-description">
+          <p className="fc-hero-description">
             Build, connect and scale agriculture,
             supply-chain, real-world asset and
             enterprise Web3 applications on Farm Chain.
           </p>
 
           {/* Buttons */}
-          <div className="fc-v2-hero-actions">
+          <div className="fc-hero-actions">
 
             <Link
               href="/developers"
-              className="fc-v2-primary-button"
+              className="fc-primary-button"
             >
               Start Building
               <span>↗</span>
@@ -41,7 +41,7 @@ export default function V2Hero() {
 
             <Link
               href="/"
-              className="fc-v2-secondary-button"
+              className="fc-secondary-button"
             >
               Explore Network
               <span>↗</span>
@@ -50,11 +50,11 @@ export default function V2Hero() {
           </div>
 
           {/* Network */}
-          <div className="fc-v2-network-card">
+          <div className="fc-network-card">
 
-            <div className="fc-v2-network-header">
+            <div className="fc-network-header">
               <div>
-                <span className="fc-v2-network-label">
+                <span className="fc-network-label">
                   NETWORK
                 </span>
 
@@ -63,13 +63,13 @@ export default function V2Hero() {
                 </strong>
               </div>
 
-              <div className="fc-v2-online">
+              <div className="fc-online">
                 <span />
                 Operational
               </div>
             </div>
 
-            <div className="fc-v2-network-stats">
+            <div className="fc-network-stats">
 
               <NetworkStat
                 label="Chain ID"
@@ -99,8 +99,8 @@ export default function V2Hero() {
       </div>
 
       {/* Decorative glow */}
-      <div className="fc-v2-hero-glow fc-v2-glow-one" />
-      <div className="fc-v2-hero-glow fc-v2-glow-two" />
+      <div className="fc-hero-glow fc-glow-one" />
+      <div className="fc-hero-glow fc-glow-two" />
 
     </section>
   );
@@ -114,7 +114,7 @@ function NetworkStat({
   value: string;
 }) {
   return (
-    <div className="fc-v2-network-stat">
+    <div className="fc-network-stat">
       <span>{label}</span>
       <strong>{value}</strong>
     </div>

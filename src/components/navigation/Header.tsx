@@ -1,23 +1,23 @@
-"use client";
+﻿"use client";
 
 import Image from "next/image";
 import Link from "next/link";
-import navigation from "@/data/v2/navigation";
+import navigation from "@/data/farmchain/navigation";
 import { useState } from "react";
 
-export default function V2Header() {
+export default function Header() {
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <header className="fc-v2-header">
+    <header className="fc-header">
       <div className="container">
-        <div className="fc-v2-header-inner">
+        <div className="fc-header-inner">
 
           {/* Logo */}
           <Link
             href="/"
-            className="fc-v2-logo"
+            className="fc-logo"
             aria-label="Farm Chain Home"
           >
             <Image
@@ -30,7 +30,7 @@ export default function V2Header() {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="fc-v2-desktop-nav">
+          <nav className="fc-desktop-nav">
             <ul>
               {navigation.map((item) => (
                 <li
@@ -40,23 +40,23 @@ export default function V2Header() {
                 >
                   <button
                     type="button"
-                    className="fc-v2-nav-button"
+                    className="fc-nav-button"
                     aria-expanded={openMenu === item.label}
                   >
                     {item.label}
 
-                    <span className="fc-v2-chevron">
-                      ↓
+                    <span className="fc-chevron">
+                      ⌄
                     </span>
                   </button>
 
                   {openMenu === item.label && item.children && (
-                    <div className="fc-v2-dropdown">
+                    <div className="fc-dropdown">
                       {item.children.map((child) => (
                         <Link
                           key={child.label}
                           href={child.href}
-                          className="fc-v2-dropdown-item"
+                          className="fc-dropdown-item"
                         >
                           <strong>{child.label}</strong>
 
@@ -77,7 +77,7 @@ export default function V2Header() {
           {/* Explorer */}
           <Link
             href="/"
-            className="fc-v2-explorer-button"
+            className="fc-explorer-button"
           >
             Launch Explorer
             <span>↗</span>
@@ -86,7 +86,7 @@ export default function V2Header() {
           {/* Mobile Button */}
           <button
             type="button"
-            className="fc-v2-mobile-button"
+            className="fc-mobile-button"
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label="Toggle navigation"
             aria-expanded={mobileOpen}
@@ -100,13 +100,13 @@ export default function V2Header() {
 
         {/* Mobile Navigation */}
         {mobileOpen && (
-          <div className="fc-v2-mobile-nav">
+          <div className="fc-mobile-nav">
             {navigation.map((item) => (
               <div
                 key={item.label}
-                className="fc-v2-mobile-group"
+                className="fc-mobile-group"
               >
-                <div className="fc-v2-mobile-title">
+                <div className="fc-mobile-title">
                   {item.label}
                 </div>
 
@@ -124,7 +124,7 @@ export default function V2Header() {
 
             <Link
               href="/"
-              className="fc-v2-explorer-button mobile"
+              className="fc-explorer-button mobile"
               onClick={() => setMobileOpen(false)}
             >
               Launch Explorer

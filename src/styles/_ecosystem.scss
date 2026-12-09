@@ -1,4 +1,4 @@
-.fc-v2-ecosystem {
+﻿.fc-ecosystem {
   position: relative;
 
   overflow: hidden;
@@ -10,7 +10,7 @@
   color: #ffffff;
 }
 
-.fc-v2-ecosystem-grid {
+.fc-ecosystem-grid {
   position: absolute;
 
   inset: 0;
@@ -39,7 +39,7 @@
   );
 }
 
-.fc-v2-ecosystem-heading {
+.fc-ecosystem-heading {
   position: relative;
 
   z-index: 2;
@@ -57,7 +57,7 @@
   margin-bottom: 65px;
 }
 
-.fc-v2-ecosystem-heading h2 {
+.fc-ecosystem-heading h2 {
   max-width: 800px;
 
   margin: 0;
@@ -69,13 +69,13 @@
   letter-spacing: -0.05em;
 }
 
-.fc-v2-ecosystem-heading h2 span {
+.fc-ecosystem-heading h2 span {
   display: block;
 
   color: #72d572;
 }
 
-.fc-v2-ecosystem-heading p {
+.fc-ecosystem-heading p {
   max-width: 520px;
 
   margin: 0;
@@ -87,7 +87,7 @@
   line-height: 1.8;
 }
 
-.fc-v2-ecosystem-grid-cards {
+.fc-ecosystem-grid-cards {
   position: relative;
 
   z-index: 2;
@@ -100,7 +100,7 @@
   gap: 16px;
 }
 
-.fc-v2-ecosystem-card {
+.fc-ecosystem-card {
   position: relative;
 
   min-height: 330px;
@@ -138,7 +138,7 @@
     box-shadow 0.3s ease;
 }
 
-.fc-v2-ecosystem-card::before {
+.fc-ecosystem-card::before {
   content: "";
 
   position: absolute;
@@ -160,7 +160,7 @@
   transition: opacity 0.35s ease;
 }
 
-.fc-v2-ecosystem-card:hover {
+.fc-ecosystem-card:hover {
   transform: translateY(-7px);
 
   border-color:
@@ -178,11 +178,11 @@
     rgba(0, 0, 0, 0.25);
 }
 
-.fc-v2-ecosystem-card:hover::before {
+.fc-ecosystem-card:hover::before {
   opacity: 0.15;
 }
 
-.fc-v2-ecosystem-card-top {
+.fc-ecosystem-card-top {
   position: relative;
 
   z-index: 2;
@@ -194,7 +194,7 @@
   justify-content: space-between;
 }
 
-.fc-v2-ecosystem-icon {
+.fc-ecosystem-icon {
   width: 54px;
   height: 54px;
 
@@ -212,9 +212,12 @@
     rgba(114, 213, 114, 0.08);
 
   font-size: 25px;
+
+  color: #72D572;
+  -webkit-text-fill-color: #72D572;
 }
 
-.fc-v2-ecosystem-number {
+.fc-ecosystem-number {
   color:
     rgba(255, 255, 255, 0.25);
 
@@ -225,13 +228,13 @@
   letter-spacing: 0.1em;
 }
 
-.fc-v2-ecosystem-card-content {
+.fc-ecosystem-card-content {
   position: relative;
 
   z-index: 2;
 }
 
-.fc-v2-ecosystem-card-content h3 {
+.fc-ecosystem-card-content h3 {
   margin: 0 0 13px;
 
   color: #ffffff;
@@ -241,7 +244,7 @@
   letter-spacing: -0.025em;
 }
 
-.fc-v2-ecosystem-card-content p {
+.fc-ecosystem-card-content p {
   margin: 0;
 
   color:
@@ -252,7 +255,7 @@
   line-height: 1.7;
 }
 
-.fc-v2-ecosystem-arrow {
+.fc-ecosystem-arrow {
   position: absolute;
 
   right: 27px;
@@ -282,8 +285,8 @@
     background 0.3s ease;
 }
 
-.fc-v2-ecosystem-card:hover
-  .fc-v2-ecosystem-arrow {
+.fc-ecosystem-card:hover
+  .fc-ecosystem-arrow {
   transform: rotate(45deg);
 
   background: #72d572;
@@ -292,32 +295,35 @@
 }
 
 @media (max-width: 991px) {
-  .fc-v2-ecosystem {
+  .fc-ecosystem {
     padding: 100px 0;
   }
 
-  .fc-v2-ecosystem-heading {
+  .fc-ecosystem-heading {
     grid-template-columns: 1fr;
 
     gap: 25px;
   }
 
-  .fc-v2-ecosystem-grid-cards {
+  .fc-ecosystem-grid-cards {
     grid-template-columns:
       repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 575px) {
-  .fc-v2-ecosystem {
+  .fc-ecosystem {
     padding: 75px 0;
   }
 
-  .fc-v2-ecosystem-grid-cards {
+  .fc-ecosystem-grid-cards {
     grid-template-columns: 1fr;
   }
 
-  .fc-v2-ecosystem-card {
+  .fc-ecosystem-card {
     min-height: 290px;
   }
 }
+
+
+

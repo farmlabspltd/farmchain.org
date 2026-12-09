@@ -1,9 +1,12 @@
+
+import type { Route } from "next";
+
 export interface EcosystemItem {
   id: string;
   title: string;
   description: string;
   icon: string;
-  href: string;
+  href: Route;
   number: string;
 }
 
@@ -13,7 +16,7 @@ const ecosystemData: EcosystemItem[] = [
     title: "Agriculture",
     description:
       "Build decentralized applications that connect farmers, agricultural assets, markets, and financial infrastructure.",
-    icon: "🌾",
+    icon: "AG",
     href: "/ecosystem",
     number: "01",
   },
@@ -22,7 +25,7 @@ const ecosystemData: EcosystemItem[] = [
     title: "Supply Chain",
     description:
       "Create transparent and traceable supply-chain systems from farm to consumer.",
-    icon: "🚚",
+    icon: "SC",
     href: "/ecosystem",
     number: "02",
   },
@@ -31,7 +34,7 @@ const ecosystemData: EcosystemItem[] = [
     title: "Real-World Assets",
     description:
       "Bring agricultural and physical assets on-chain through tokenization and programmable ownership.",
-    icon: "◇",
+    icon: "RWA",
     href: "/ecosystem",
     number: "03",
   },
@@ -40,7 +43,7 @@ const ecosystemData: EcosystemItem[] = [
     title: "DeFi",
     description:
       "Build decentralized financial applications around agricultural and real-world assets.",
-    icon: "◈",
+    icon: "DF",
     href: "/ecosystem",
     number: "04",
   },
@@ -49,7 +52,7 @@ const ecosystemData: EcosystemItem[] = [
     title: "Enterprise",
     description:
       "Deploy scalable blockchain infrastructure for organizations and enterprise applications.",
-    icon: "▣",
+    icon: "EN",
     href: "/ecosystem",
     number: "05",
   },
@@ -58,7 +61,7 @@ const ecosystemData: EcosystemItem[] = [
     title: "Sustainability",
     description:
       "Create transparent systems for carbon assets, environmental data, and sustainable agriculture.",
-    icon: "♻",
+    icon: "SU",
     href: "/ecosystem",
     number: "06",
   },

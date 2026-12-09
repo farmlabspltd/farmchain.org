@@ -1,21 +1,21 @@
-import Link from "next/link";
-import ecosystemData from "@/data/v2/ecosystem";
+﻿import Link from "next/link";
+import ecosystemData from "@/data/farmchain/ecosystem";
 
-export default function V2Ecosystem() {
+export default function Ecosystem() {
   return (
-    <section className="fc-v2-ecosystem">
+    <section className="fc-ecosystem">
 
       {/* Background */}
-      <div className="fc-v2-ecosystem-grid" />
+      <div className="fc-ecosystem-grid" />
 
       <div className="container">
 
         {/* Section Heading */}
 
-        <div className="fc-v2-ecosystem-heading">
+        <div className="fc-ecosystem-heading">
 
           <div>
-            <span className="fc-v2-section-eyebrow">
+            <span className="fc-section-eyebrow">
               ECOSYSTEM
             </span>
 
@@ -36,24 +36,24 @@ export default function V2Ecosystem() {
 
         {/* Ecosystem Grid */}
 
-        <div className="fc-v2-ecosystem-grid-cards">
+        <div className="fc-ecosystem-grid-cards">
 
           {ecosystemData.map((item) => (
             <Link
               key={item.id}
               href={item.href}
-              className="fc-v2-ecosystem-card"
+              className="fc-ecosystem-card"
             >
 
               {/* Card Top */}
 
-              <div className="fc-v2-ecosystem-card-top">
+              <div className="fc-ecosystem-card-top">
 
-                <div className="fc-v2-ecosystem-icon">
+                <div className="fc-ecosystem-icon">
                   {item.icon}
                 </div>
 
-                <span className="fc-v2-ecosystem-number">
+                <span className="fc-ecosystem-number">
                   {item.number}
                 </span>
 
@@ -61,7 +61,7 @@ export default function V2Ecosystem() {
 
               {/* Content */}
 
-              <div className="fc-v2-ecosystem-card-content">
+              <div className="fc-ecosystem-card-content">
 
                 <h3>
                   {item.title}
@@ -75,9 +75,7 @@ export default function V2Ecosystem() {
 
               {/* Arrow */}
 
-              <div className="fc-v2-ecosystem-arrow">
-                ↗
-              </div>
+              <div className="fc-ecosystem-arrow">{"\u2192"}</div>
 
             </Link>
           ))}
@@ -88,3 +86,4 @@ export default function V2Ecosystem() {
     </section>
   );
 }
+

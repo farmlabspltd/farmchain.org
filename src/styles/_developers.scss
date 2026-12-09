@@ -1,0 +1,288 @@
+.fc-developers {
+  position: relative;
+  overflow: hidden;
+
+  padding: 125px 0;
+
+  background: #061019;
+  color: #ffffff;
+}
+
+.fc-developers::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      rgba(114, 213, 114, 0.018) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(114, 213, 114, 0.018) 1px,
+      transparent 1px
+    );
+
+  background-size: 80px 80px;
+
+  pointer-events: none;
+}
+
+.fc-developers-glow {
+  position: absolute;
+
+  width: 600px;
+  height: 350px;
+
+  left: 50%;
+  top: 0;
+
+  transform: translateX(-50%);
+
+  background: #42d66a;
+
+  filter: blur(180px);
+
+  opacity: 0.045;
+
+  pointer-events: none;
+}
+
+.fc-developers-heading {
+  position: relative;
+  z-index: 2;
+
+  max-width: 760px;
+
+  margin: 0 auto 60px;
+
+  text-align: center;
+}
+
+.fc-section-eyebrow {
+  display: inline-block;
+
+  margin-bottom: 16px;
+
+  color: #72d572;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  letter-spacing: 0.16em;
+}
+
+.fc-developers-heading h2 {
+  margin: 0 0 18px;
+
+  font-size: clamp(42px, 5vw, 68px);
+
+  line-height: 1;
+
+  letter-spacing: -0.05em;
+}
+
+.fc-developers-heading h2 span {
+  color: #72d572;
+}
+
+.fc-developers-heading p {
+  max-width: 600px;
+
+  margin: 0 auto;
+
+  color: rgba(255, 255, 255, 0.52);
+
+  line-height: 1.8;
+}
+
+.fc-developer-grid {
+  position: relative;
+  z-index: 2;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 14px;
+}
+
+.fc-developer-card {
+  position: relative;
+
+  min-height: 185px;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 25px;
+
+  border: 1px solid
+    rgba(255, 255, 255, 0.075);
+
+  border-radius: 15px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.055),
+      rgba(255, 255, 255, 0.018)
+    );
+
+  text-decoration: none;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease;
+}
+
+.fc-developer-card:hover {
+  transform: translateY(-5px);
+
+  border-color:
+    rgba(114, 213, 114, 0.38);
+
+  background:
+    rgba(114, 213, 114, 0.055);
+}
+
+.fc-developer-icon {
+  width: 43px;
+  height: 43px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 22px;
+
+  border: 1px solid
+    rgba(114, 213, 114, 0.3);
+
+  border-radius: 11px;
+
+  color: #72d572;
+
+  font-size: 20px;
+  font-weight: 700;
+
+  background:
+    rgba(114, 213, 114, 0.06);
+}
+
+.fc-developer-content {
+  padding-right: 25px;
+}
+
+.fc-developer-content h3 {
+  margin: 0 0 9px;
+
+  color: #ffffff;
+
+  font-size: 18px;
+
+  letter-spacing: -0.02em;
+}
+
+.fc-developer-content p {
+  margin: 0;
+
+  color:
+    rgba(255, 255, 255, 0.43);
+
+  font-size: 13px;
+
+  line-height: 1.6;
+}
+
+.fc-developer-arrow {
+  position: absolute;
+
+  right: 22px;
+  bottom: 20px;
+
+  color: #72d572;
+
+  font-size: 19px;
+
+  transition:
+    transform 0.3s ease;
+}
+
+.fc-developer-card:hover
+  .fc-developer-arrow {
+  transform: translate(3px, -3px);
+}
+
+.fc-developer-cta {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+
+  justify-content: center;
+
+  margin-top: 38px;
+}
+
+.fc-build-button {
+  display: inline-flex;
+
+  align-items: center;
+  gap: 14px;
+
+  padding: 13px 27px;
+
+  border: 1px solid #72d572;
+
+  border-radius: 8px;
+
+  color: #72d572;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  text-decoration: none;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.fc-build-button span {
+  font-size: 18px;
+}
+
+.fc-build-button:hover {
+  background: #72d572;
+
+  color: #061019;
+
+  transform: translateY(-2px);
+}
+
+@media (max-width: 1199px) {
+  .fc-developer-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .fc-developers {
+    padding: 90px 0;
+  }
+
+  .fc-developer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fc-developer-card {
+    min-height: 165px;
+  }
+}
