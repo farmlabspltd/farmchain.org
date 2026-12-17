@@ -40,3 +40,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+
+# Nested documentation project exclusions
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+**/.turbo/
+**/*.tsbuildinfo
+/docs-site/.env*
