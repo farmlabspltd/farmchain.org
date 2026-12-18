@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import Link from "next/link";
 import { docsNavigation } from "../data/navigation";
 
@@ -14,7 +14,7 @@ export default function ArticleShell({ title, children }: { title: string; child
         <nav className="header-links">
           <Link href="https://farmchain.org">Website ↗</Link>
           <Link href="https://fmcscan.com">Explorer ↗</Link>
-          <Link href="https://github.com/farmlabspltd/farmchain.org" target="_blank">GitHub ↗</Link>
+          <Link href="https://github.com/farmlabspltd/farmchain.org">GitHub ↗</Link>
         </nav>
       </header>
       <div className="docs-layout">

@@ -65,7 +65,7 @@ export default function DocsShell() {
         <nav className="header-links">
           <Link href="https://farmchain.org">Website <ExternalLink size={13} /></Link>
           <Link href="https://fmcscan.com">Explorer <ExternalLink size={13} /></Link>
-          <Link href="https://github.com/farmlabspltd/farmchain.org" target="_blank">
+          <Link href="https://github.com/farmlabspltd/farmchain.org">
             GitHub <ExternalLink size={13} />
           </Link>
         </nav>
