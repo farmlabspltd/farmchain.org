@@ -12,9 +12,9 @@ export default function ArticleShell({ title, children }: { title: string; child
           <span className="docs-label">DOCS</span>
         </div>
         <nav className="header-links">
-          <Link href="https://farmchain.org">Website ↗</Link>
-          <Link href="https://fmcscan.com">Explorer ↗</Link>
-          <Link href="https://github.com/farmlabspltd/farmchain.org">GitHub ↗</Link>
+          <Link href="https://farmchain.org" target="_blank" rel="noopener noreferrer">Website ↗</Link>
+          <Link href="https://fmcscan.com" target="_blank" rel="noopener noreferrer">Explorer ↗</Link>
+          <Link href="https://github.com/farmlabspltd/farmchain.org" target="_blank" rel="noopener noreferrer">GitHub ↗</Link>
         </nav>
       </header>
       <div className="docs-layout">
