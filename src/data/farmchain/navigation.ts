@@ -1,11 +1,9 @@
-import type { Route } from "next";
-
 export interface NavItem {
   label: string;
-  href?: Route;
+  href?: string;
   children?: {
     label: string;
-    href: Route;
+    href: string;
     description?: string;
   }[];
 }
@@ -21,17 +19,17 @@ const navigation: NavItem[] = [
       },
       {
         label: "Network Stats",
-        href: "/",
+        href: "/network",
         description: "View network information",
       },
       {
         label: "Explorer",
-        href: "/",
+        href: "https://fmcscan.com",
         description: "Explore blocks and transactions",
       },
       {
         label: "RPC",
-        href: "/developers",
+        href: "/developers#rpc",
         description: "Connect applications to Farm Chain",
       },
     ],
@@ -47,17 +45,17 @@ const navigation: NavItem[] = [
       },
       {
         label: "Agriculture",
-        href: "/ecosystem",
+        href: "/ecosystem#agriculture",
         description: "Agriculture applications",
       },
       {
         label: "Supply Chain",
-        href: "/ecosystem",
+        href: "/ecosystem#supply-chain",
         description: "Transparent supply-chain infrastructure",
       },
       {
         label: "RWA",
-        href: "/ecosystem",
+        href: "/ecosystem#rwa",
         description: "Real-world asset infrastructure",
       },
     ],
@@ -73,17 +71,17 @@ const navigation: NavItem[] = [
       },
       {
         label: "Documentation",
-        href: "/docs",
+        href: "https://docs.farmchain.org",
         description: "Technical documentation",
       },
       {
         label: "RPC & APIs",
-        href: "/developers",
+        href: "/developers#rpc",
         description: "Network connection resources",
       },
       {
         label: "GitHub",
-        href: "https://github.com/farmlabspltd/farmchain.org" as Route,
+        href: "https://github.com/farmlabspltd/farmchain.org",
         description: "Farm Chain source repository",
       },
     ],
@@ -99,12 +97,12 @@ const navigation: NavItem[] = [
       },
       {
         label: "Become a Validator",
-        href: "/validators",
+        href: "/validators#become-a-validator",
         description: "Learn how to operate a validator",
       },
       {
         label: "Validator Requirements",
-        href: "/validators",
+        href: "/validators#requirements",
         description: "Hardware and network requirements",
       },
     ],
@@ -120,7 +118,7 @@ const navigation: NavItem[] = [
       },
       {
         label: "Roadmap",
-        href: "/about",
+        href: "/roadmap",
         description: "Farm Chain development roadmap",
       },
       {

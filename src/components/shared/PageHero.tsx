@@ -3,24 +3,14 @@ type Props = {
   subtitle?: string;
 };
 
-export default function PageHero({
-  title,
-  subtitle,
-}: Props) {
+export default function PageHero({ title, subtitle }: Props) {
   return (
-    <section className="py-5 text-center bg-dark text-white">
-      <div className="container">
-
-        <h1 className="display-4 fw-bold">
-          {title}
-        </h1>
-
-        {subtitle && (
-          <p className="lead mt-3">
-            {subtitle}
-          </p>
-        )}
-
+    <section className="fc-page-hero">
+      <div className="fc-page-hero-grid" aria-hidden="true" />
+      <div className="fc-page-hero-glow" aria-hidden="true" />
+      <div className="container fc-page-hero-content">
+        <h1>{title}</h1>
+        {subtitle && <p>{subtitle}</p>}
       </div>
     </section>
   );

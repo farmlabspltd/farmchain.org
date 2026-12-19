@@ -178,3 +178,25 @@
     margin-top: 20px;
   }
 }
+.fc-nav-button:focus-visible,
+.fc-dropdown-item:focus-visible,
+.fc-explorer-button:focus-visible,
+.fc-mobile-button:focus-visible,
+.fc-mobile-nav a:focus-visible {
+  outline: 2px solid #72d572;
+  outline-offset: 4px;
+}
+
+.fc-dropdown {
+  z-index: 1001;
+}
+
+.fc-mobile-button {
+  cursor: pointer;
+}
+
+
+
+/* FIXED HEADER */
+.fc-header { position: fixed; top: 0; left: 0; right: 0; width: 100%; z-index: 1000; }
+body { padding-top: 82px; }

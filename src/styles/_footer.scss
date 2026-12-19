@@ -1,4 +1,4 @@
-.fc-footer {
+﻿.fc-footer {
   position: relative;
 
   overflow: hidden;
@@ -268,7 +268,7 @@
   display: grid;
 
   grid-template-columns:
-    repeat(5, minmax(0, 1fr));
+    repeat(6, minmax(0, 1fr));
 
   gap: 30px;
 }
@@ -347,124 +347,6 @@
   opacity: 1;
 }
 
-/* Newsletter */
-
-.fc-footer-newsletter {
-  position: relative;
-  z-index: 2;
-
-  display: grid;
-
-  grid-template-columns:
-    auto 1fr minmax(380px, 0.9fr);
-
-  align-items: center;
-
-  gap: 25px;
-
-  margin-bottom: 30px;
-
-  padding: 25px;
-
-  border: 1px solid
-    rgba(114, 213, 114, 0.22);
-
-  border-radius: 15px;
-
-  background:
-    rgba(114, 213, 114, 0.025);
-}
-
-.fc-newsletter-icon {
-  width: 55px;
-  height: 55px;
-
-  display: flex;
-
-  align-items: center;
-  justify-content: center;
-
-  border: 1px solid
-    rgba(114, 213, 114, 0.35);
-
-  border-radius: 50%;
-
-  color: #72d572;
-
-  font-size: 23px;
-}
-
-.fc-newsletter-content h3 {
-  margin: 0 0 5px;
-
-  font-size: 19px;
-}
-
-.fc-newsletter-content p {
-  margin: 0;
-
-  color:
-    rgba(255, 255, 255, 0.45);
-
-  font-size: 13px;
-}
-
-.fc-newsletter-form {
-  display: flex;
-
-  gap: 10px;
-}
-
-.fc-newsletter-form input {
-  min-width: 0;
-  flex: 1;
-
-  height: 50px;
-
-  padding: 0 16px;
-
-  border: 1px solid
-    rgba(255, 255, 255, 0.1);
-
-  border-radius: 8px;
-
-  outline: none;
-
-  background:
-    rgba(0, 0, 0, 0.2);
-
-  color: #ffffff;
-}
-
-.fc-newsletter-form input::placeholder {
-  color:
-    rgba(255, 255, 255, 0.35);
-}
-
-.fc-newsletter-form button {
-  height: 50px;
-
-  padding: 0 20px;
-
-  border: 0;
-
-  border-radius: 8px;
-
-  background: #72d572;
-
-  color: #061019;
-
-  font-weight: 700;
-
-  cursor: pointer;
-}
-
-.fc-newsletter-form button span {
-  margin-left: 8px;
-
-  font-size: 17px;
-}
-
 /* Bottom */
 
 .fc-footer-bottom {
@@ -473,8 +355,7 @@
 
   display: grid;
 
-  grid-template-columns:
-    1fr auto auto;
+  grid-template-columns: 1fr auto;
 
   align-items: center;
 
@@ -551,7 +432,7 @@
 
   .fc-footer-columns {
     grid-template-columns:
-      repeat(5, minmax(120px, 1fr));
+      repeat(3, minmax(0, 1fr));
   }
 
   .fc-footer-newsletter {
@@ -615,3 +496,25 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+/* SOCIAL BRAND ICONS */
+.fc-footer-social a { width: 44px; height: 44px; font-size: 0; border-color: rgba(255,255,255,0.12); background: rgba(255,255,255,0.04); }
+.fc-footer-social a svg { width: 22px; height: 22px; display: block; fill: currentColor; }
+.fc-footer-social a.fc-social-facebook { color: #1877F2; }
+.fc-footer-social a.fc-social-x { color: #FFFFFF; }
+.fc-footer-social a.fc-social-instagram { color: #E4405F; }
+.fc-footer-social a.fc-social-telegram { color: #229ED9; }
+.fc-footer-social a.fc-social-github { color: #FFFFFF; }
+.fc-footer-social a:hover { transform: translateY(-3px); border-color: currentColor; background: rgba(255,255,255,0.08); }
+
+
+/* FOOTER NEWSLETTER AND LANGUAGE ALIGNMENT */
+.fc-footer-newsletter { display: grid; grid-template-columns: 56px minmax(0, 1fr); align-items: center; gap: 20px; margin: 0 0 35px; padding: 24px 28px; border: 1px solid rgba(255,255,255,0.10); border-radius: 12px; background: rgba(255,255,255,0.035); }
+.fc-newsletter-content h3 { margin: 0 0 8px; color: #ffffff; font-size: 20px; font-weight: 700; line-height: 1.4; }
+.fc-newsletter-content p { margin: 0; color: rgba(255,255,255,0.72); font-size: 14px; line-height: 1.6; }
+.fc-newsletter-icon { display: flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 50%; color: #72d572; background: rgba(114,213,114,0.12); font-size: 26px; }
+.fc-footer-bottom { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 16px; }
+.fc-footer-legal { justify-content: center; flex-wrap: wrap; }
+.fc-language { justify-self: center; display: inline-flex; align-items: center; justify-content: center; margin: 4px auto 0; padding: 8px 14px; border: 1px solid rgba(255,255,255,0.12); border-radius: 6px; }
+@media (max-width: 767px) { .fc-footer-newsletter { grid-template-columns: 1fr; text-align: center; justify-items: center; padding: 22px 18px; } }

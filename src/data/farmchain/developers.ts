@@ -1,4 +1,4 @@
-
+﻿
 import type { Route } from "next";
 
 export interface DeveloperResource {
@@ -17,7 +17,8 @@ const developerResources: DeveloperResource[] = [
     description:
       "Step-by-step guides, network information, APIs and technical documentation.",
     icon: "DOC",
-    href: "/docs",
+    href: "https://docs.farmchain.org",
+    external: true,
   },
   {
     id: "rpc",
@@ -80,3 +81,4 @@ const developerResources: DeveloperResource[] = [
 ];
 
 export default developerResources;
+
